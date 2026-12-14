@@ -1,0 +1,28 @@
+{
+    "job_id": "12347",
+    "job_name": "genomic-analysis",
+    "state": "TIMEOUT",
+    "runtime": "02:00:00",
+    "time_limit": "02:00:00",
+    "allocated_cpus": 8,
+    "requested_memory": "16GN",
+    "maximum_recorded_memory": "12000M",
+    "maximum_recorded_memory_mb": 12000.0,
+    "requested_memory_mb": 16384.0,
+    "memory_utilization_percent": 73.24,
+    "runtime_utilization_percent": 100.0,
+    "memory_record_source": "12347",
+    "job_steps": [],
+    "memory_recommendations": [
+        "No immediate memory pressure detected."
+    ],
+    "runtime_recommendations": [
+        "Job reached its allocated time limit.",
+        "Review execution time and workload complexity.",
+        "Consider optimizing the workload or testing a longer limit."
+    ],
+    "diagnostic_findings": [
+        "Job exceeded its allocated runtime.",
+        "Review execution time and workload size."
+    ]
+}

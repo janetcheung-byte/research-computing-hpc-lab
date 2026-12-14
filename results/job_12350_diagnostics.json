@@ -1,0 +1,45 @@
+{
+    "job_id": "12350",
+    "job_name": "research-test",
+    "state": "COMPLETED",
+    "runtime": "00:05:00",
+    "time_limit": "00:10:00",
+    "allocated_cpus": 4,
+    "requested_memory": "4GN",
+    "maximum_recorded_memory": "3500M",
+    "maximum_recorded_memory_mb": 3500.0,
+    "requested_memory_mb": 4096.0,
+    "memory_utilization_percent": 85.45,
+    "runtime_utilization_percent": 50.0,
+    "memory_record_source": "12350.0",
+    "job_steps": [
+        {
+            "job_id": "12350.batch",
+            "job_name": "batch",
+            "state": "COMPLETED",
+            "max_rss": "2500M"
+        },
+        {
+            "job_id": "12350.extern",
+            "job_name": "extern",
+            "state": "COMPLETED",
+            "max_rss": "100M"
+        },
+        {
+            "job_id": "12350.0",
+            "job_name": "python",
+            "state": "COMPLETED",
+            "max_rss": "3500M"
+        }
+    ],
+    "memory_recommendations": [
+        "Memory utilization is elevated.",
+        "Monitor future job executions."
+    ],
+    "runtime_recommendations": [
+        "No immediate runtime concern detected."
+    ],
+    "diagnostic_findings": [
+        "Job completed successfully."
+    ]
+}

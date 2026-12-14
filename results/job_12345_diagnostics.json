@@ -1,0 +1,28 @@
+{
+    "job_id": "12345",
+    "job_name": "public-health-demo",
+    "state": "OUT_OF_MEMORY",
+    "runtime": "00:08:12",
+    "time_limit": "00:10:00",
+    "allocated_cpus": 2,
+    "requested_memory": "4GN",
+    "maximum_recorded_memory": "4037M",
+    "maximum_recorded_memory_mb": 4037.0,
+    "requested_memory_mb": 4096.0,
+    "memory_utilization_percent": 98.56,
+    "runtime_utilization_percent": 82.0,
+    "memory_record_source": "12345",
+    "job_steps": [],
+    "memory_recommendations": [
+        "High memory utilization detected.",
+        "Review application memory usage.",
+        "Consider testing a higher memory allocation."
+    ],
+    "runtime_recommendations": [
+        "No immediate runtime concern detected."
+    ],
+    "diagnostic_findings": [
+        "Job encountered an out-of-memory condition.",
+        "Review memory usage and application logs."
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "job_id": "12346",
+    "job_name": "data-analysis",
+    "state": "COMPLETED",
+    "runtime": "00:03:45",
+    "time_limit": "00:10:00",
+    "allocated_cpus": 4,
+    "requested_memory": "8GN",
+    "maximum_recorded_memory": "2150M",
+    "maximum_recorded_memory_mb": 2150.0,
+    "requested_memory_mb": 8192.0,
+    "memory_utilization_percent": 26.25,
+    "runtime_utilization_percent": 37.5,
+    "memory_record_source": "12346",
+    "job_steps": [],
+    "memory_recommendations": [
+        "No immediate memory pressure detected."
+    ],
+    "runtime_recommendations": [
+        "No immediate runtime concern detected."
+    ],
+    "diagnostic_findings": [
+        "Job completed successfully."
+    ]
+}

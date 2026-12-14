@@ -1,0 +1,32 @@
+{
+  "dataset": "public_health_synthetic.csv",
+  "row_count": 50000,
+  "column_count": 7,
+  "missing_values_by_column": {
+    "participant_id": 0,
+    "age": 0,
+    "bmi": 0,
+    "systolic_bp": 0,
+    "weekly_activity_minutes": 0,
+    "borough": 0,
+    "synthetic_outcome_flag": 0
+  },
+  "numeric_means": {
+    "age": 53.46,
+    "bmi": 26.99,
+    "systolic_bp": 122.0,
+    "weekly_activity_minutes": 150.54
+  },
+  "synthetic_outcome_flag_counts": {
+    "0": 32272,
+    "1": 17728
+  },
+  "borough_row_counts": {
+    "Bronx": 10123,
+    "Brooklyn": 9973,
+    "Manhattan": 10086,
+    "Queens": 9919,
+    "Staten Island": 9899
+  },
+  "note": "Synthetic demonstration data only; not clinical or population estimates."
+}
